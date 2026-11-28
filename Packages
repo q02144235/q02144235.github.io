@@ -9,6 +9,6 @@ Architecture: iphoneos-arm64e
 Version: 0.1.0-1+debug
 Installed-Size: 176
 Filename: debs/com.q0214.aodwallpaperblur_0.1.0-1+debug_iphoneos-arm64e.deb
-Size: 13728
-MD5sum: 93dbe3ce189235c44c583bb72bac7960
-SHA256: c6e2eddf520e4bbe07a908895762861c0fa127d4d52dbedb610aee5d0ceb05cc
+Size: 13724
+MD5sum: f28e44b98fc16bb723cca0a15cc1ce6d
+SHA256: 38bb26c9e7952d610a61501d5de17b97d857e9fce67962906ee992b738172395
