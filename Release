@@ -1,0 +1,13 @@
+Origin: q0124
+Label: q0124
+Suite: stable
+Version: 1.0
+Codename: stable
+Architectures: iphoneos-arm64e iphoneos-arm64
+Components: main
+Description: q0124 个人软件源
+Date: Sat, 28 Nov 2026 06:03:16 UTC
+MD5Sum:
+ 95243a7cd351555d49e2cd1f9c5341db 514 Packages
+SHA256:
+ c8cdf99944f2373cfe3dc8fb10ccf33a08cfcb27b5c6988da867165c20c44b9a 514 Packages
