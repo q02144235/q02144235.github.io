@@ -8,7 +8,7 @@ Depends: mobilesubstrate, firmware (>= 16.0)
 Architecture: iphoneos-arm64e
 Version: 0.1.0-1+debug
 Installed-Size: 176
-Filename: debs/com.q0214.aodwallpaperblur_0.1.0-1+debug_iphoneos-arm64e.deb
-Size: 13724
-MD5sum: f28e44b98fc16bb723cca0a15cc1ce6d
-SHA256: 38bb26c9e7952d610a61501d5de17b97d857e9fce67962906ee992b738172395
+Filename: debs/com.q0214.aodwallpaperblur_0.1.0-1+debug_iphoneos-arm64e-a72fc172.deb
+Size: 13726
+MD5sum: a72fc172001f68203d7d847704041e52
+SHA256: eb19932102a7f84f9e9d9e63389b299ae550b27febcffae0fe1b6cde15fec4c1
