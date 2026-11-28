@@ -98,13 +98,15 @@ def main():
     deb_out = os.path.join(out_dir, "debs")
     os.makedirs(deb_out, exist_ok=True)
 
-    # 源图标（可选）：拷贝到源根目录
+    # 源图标（可选）：拷贝到源根目录（就地模式下源=目标，跳过）
     if icon_path:
         if not os.path.isfile(icon_path):
             print(f"[!] 找不到图标文件: {icon_path}")
             sys.exit(1)
-        shutil.copy2(icon_path, os.path.join(out_dir, "CydiaIcon.png"))
-        print(f"[+] 已放入源图标 CydiaIcon.png")
+        dst_icon = os.path.join(out_dir, "CydiaIcon.png")
+        if os.path.abspath(icon_path) != os.path.abspath(dst_icon):
+            shutil.copy2(icon_path, dst_icon)
+        print(f"[+] 源图标就绪 CydiaIcon.png")
 
     deb_files = sorted(
         f for f in os.listdir(src_dir)
