@@ -6,14 +6,14 @@ Codename: stable
 Architectures: iphoneos-arm64e iphoneos-arm64
 Components: main
 Description: q0124 个人软件源
-Date: Sat, 28 Nov 2026 17:45:39 UTC
+Date: Sat, 28 Nov 2026 17:46:02 UTC
 MD5Sum:
- a17a99244d9f42efa0af9bee3d69a9fd 1039 Packages
- a1873edff68ddfe5bdb1c7dd38d3f7f0 536 Packages.gz
- 1bdf0b49dec2e0eb056304149f71d93f 637 Packages.bz2
- 192af535047d8320506b989c03015e4b 560 Packages.xz
+ 3765f42db26874afeb6cc897e5ff88c3 1057 Packages
+ 8c7797e3da01322cc40ebe4e61838459 539 Packages.gz
+ 1df009cb2c347396ba54db0687598360 654 Packages.bz2
+ 5dbdfad0c99eba2a2452875641b3a3e5 564 Packages.xz
 SHA256:
- 1bdc1aa58f696ed3c4d197b793dd1b3fb77effdf4c7c9ec9d5f67d793e3a99a4 1039 Packages
- f68da47cd87b94e2236c31425b3aa27a611636337e99eec1a0a19c7ca3bbdd15 536 Packages.gz
- 0943d3ec44965cd56d5552cdec2a8f89f6ad8c772e524e75afe138472ac17505 637 Packages.bz2
- a2126b3c2c038fcf22b2148945187f2caaa2c81e99f42c8557aa33d783d3500f 560 Packages.xz
+ 91383da498d4b99c063998f95b694e7f62366a79bdab786db57dc7c648d8e95e 1057 Packages
+ c8071173a368ca68d60ac83f5116b91626cf702add3823189a9572b0d0bd2959 539 Packages.gz
+ 0b88cddb2ecc27cdb945b47c940241946423992bb8d6a57de01cd159646dfab6 654 Packages.bz2
+ 5b0098b6541ee960b279ce84ec4804fcaae43f1641a61a03412921dfe5f4bc22 564 Packages.xz
