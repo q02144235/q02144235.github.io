@@ -8,7 +8,22 @@ Depends: mobilesubstrate, firmware (>= 16.0)
 Architecture: iphoneos-arm64e
 Version: 0.1.0-1+debug
 Installed-Size: 176
-Filename: debs/com.q0214.aodwallpaperblur_0.1.0-1+debug_iphoneos-arm64e-a72fc172-a72fc172-a72fc172-a72fc172.deb
+Filename: debs/com.q0214.aodwallpaperblur_0.1.0-1+debug_iphoneos-arm64e-a72fc172-a72fc172-a72fc172-a72fc172-a72fc172.deb
+Size: 13726
+MD5sum: a72fc172001f68203d7d847704041e52
+SHA256: eb19932102a7f84f9e9d9e63389b299ae550b27febcffae0fe1b6cde15fec4c1
+
+Package: com.q0214.aodwallpaperblur
+Name: AODBlur
+Description: 仿iOS26全天候显示模糊壁纸图像
+Maintainer: q0214 <q0214@example.com>
+Author: q0214 <q0214@example.com>
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.0-1+debug
+Installed-Size: 176
+Filename: debs/com.q0214.aodwallpaperblur_0.1.0-1+debug_iphoneos-arm64e-a72fc172.deb
 Size: 13726
 MD5sum: a72fc172001f68203d7d847704041e52
 SHA256: eb19932102a7f84f9e9d9e63389b299ae550b27febcffae0fe1b6cde15fec4c1
@@ -23,7 +38,22 @@ Depends: mobilesubstrate, firmware (>= 16.0)
 Architecture: iphoneos-arm64e
 Version: 0.1.0-1+debug
 Installed-Size: 172
-Filename: debs/com.q0214.darkwallpaper_0.1.0-1+debug_iphoneos-arm64e-204a6e93.deb
+Filename: debs/com.q0214.darkwallpaper_0.1.0-1+debug_iphoneos-arm64e-204a6e93-204a6e93.deb
 Size: 9292
 MD5sum: 204a6e9373fd6f15e2647e01960b0d68
 SHA256: cde118f6487113fe917576ae523f873918807f3583b04c45df8e40d414b90bcf
+
+Package: com.q0214.darkwallpaper
+Name: DarkWallpaper
+Description: 仿iOS15深色外观下调暗壁纸
+Maintainer: q0214 <q0214@example.com>
+Author: q0214 <q0214@example.com>
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0)
+Architecture: iphoneos-arm64e
+Version: 0.1.1-1+debug
+Installed-Size: 176
+Filename: debs/com.q0214.darkwallpaper_0.1.1-1+debug_iphoneos-arm64e-29e2ec41.deb
+Size: 10370
+MD5sum: 29e2ec416a024c6c4ede5add7aec423a
+SHA256: 5f9afbc49d0a048c62e2f7fd83fa38b45fa50437348d3d6b2ad2d151220aee4e
